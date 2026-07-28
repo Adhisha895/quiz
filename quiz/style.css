@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Times New Roman', Times, serif, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#FFB6C1,#FF69B4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color:#444;
+}
+
+/* Main Card */
+
+.container{
+    width:550px;
+    max-width:90%;
+    background:#FFF5F8;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 12px 30px rgba(233,30,99,0.35);
+    text-align:center;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Headings */
+
+h1{
+    color:#D81B60;
+    margin-bottom:20px;
+    font-size:36px;
+}
+
+h2{
+    color:#880E4F;
+    margin-bottom:25px;
+    font-size:26px;
+}
+
+/* Welcome Text */
+
+p{
+    color:#555;
+    line-height:1.7;
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+/* Main Buttons */
+
+.main-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:40px;
+    background:#E91E63;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:all .3s ease;
+}
+
+.main-btn:hover{
+    background:#C2185B;
+    transform:translateY(-4px) scale(1.03);
+    box-shadow:0 0 20px rgba(233,30,99,.6);
+}
+
+.main-btn:active{
+    transform:scale(.96);
+}
+
+/* Answer Buttons */
+
+.answer-btn{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border:2px solid #F48FB1;
+    border-radius:12px;
+    background:#FCE4EC;
+    color:#444;
+    cursor:pointer;
+    font-size:17px;
+    transition:all .3s ease;
+}
+
+.answer-btn:hover{
+    background:#F8BBD0;
+    transform:translateY(-2px);
+    box-shadow:0 5px 15px rgba(255,105,180,.3);
+}
+
+/* Disable after selection */
+
+.answer-btn:disabled{
+    cursor:not-allowed;
+}
+
+/* Correct Answer */
+
+.correct{
+    background:#81C784 !important;
+    border-color:#43A047 !important;
+    color:white !important;
+}
+
+/* Wrong Answer */
+
+.wrong{
+    background:#EF5350 !important;
+    border-color:#C62828 !important;
+    color:white !important;
+}
+
+/* Score */
+
+#score{
+    font-size:34px;
+    color:#D81B60;
+    margin:25px 0;
+    line-height:1.5;
+}
+
+/* Result Message */
+
+#result h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+#result button{
+    margin-top:25px;
+}
+
+/* Question Number */
+
+#question{
+    font-size:24px;
+    line-height:1.5;
+    color:#880E4F;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    .container{
+        width:95%;
+        padding:25px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    #question{
+        font-size:20px;
+    }
+
+    .main-btn,
+    .answer-btn{
+        font-size:16px;
+    }
+
+}

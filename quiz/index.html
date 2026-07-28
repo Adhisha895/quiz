@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Welcome Screen -->
+<div id="welcome" class="container">
+    <h1> Welcome to the Quiz!</h1>
+
+    <p>
+        Test your knowledge with 20 fun questions.
+    </p>
+
+    <button id="startBtn" class="main-btn">
+        Start Quiz
+    </button>
+</div>
+
+<!-- Quiz Screen -->
+<div id="quiz" class="container hidden">
+
+    <h2 id="question"></h2>
+
+    <div id="answers"></div>
+
+    <button id="nextBtn" class="main-btn">
+        Next
+    </button>
+
+</div>
+
+<!-- Result Screen -->
+<div id="result" class="container hidden">
+
+    <h1>Quiz Completed!</h1>
+
+    <h2 id="score"></h2>
+
+    <button onclick="location.reload()" class="main-btn">
+        Play Again
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
